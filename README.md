@@ -40,7 +40,7 @@ Lean Six Sigma Black Belt | 20+ Years of Pattern Recognition & System Synthesis
 
 
 <p align="center">
-I am a Solutions Architect and the founder of <b>Coqui Cloud</b>. My value is built on a quarter-century of <b>Systems Pattern Recognition</b>. By merging <b>Lean Six Sigma discipline</b> with <b>obsessive technical research</b>, I transform complex chaos into high-redundancy, waste-free environments.<br><br>
+I am a Solutions Architect and the founder of <b>Coqui Cloud</b>. My value is built on 20+ years of <b>Systems Pattern Recognition</b>. By merging <b>Lean Six Sigma discipline</b> with <b>obsessive technical research</b>, I transform complex chaos into high-redundancy, waste-free environments.<br><br>
 <i>"My continuous contribution graph is the telemetry of an automated, AI-orchestrated CI/CD pipeline I built to manage 5 concurrent enterprise repositories. I actively code, branch, and orchestrate daily—having fully automated my own job hunt—so I can focus entirely on scaling architectural output and deploying zero-knowledge infrastructure."</i>
 </p>
 
@@ -71,7 +71,7 @@ I am a Solutions Architect and the founder of <b>Coqui Cloud</b>. My value is bu
 <br>
 <em>"I don't simply read code; I feel the logic like a physical pattern. I take an architecture like a basketball—I grab it, bounce it back and forth, feel the weight of it. I trace the seams, the tiny texture shapes, feeling for the weak points. That's how I see technology. I don't just build systems; I engineer them for unbreakable integrity."</em>
 <br><br>
-My value is built on a quarter-century of <b>Systems Pattern Recognition</b>. By merging Lean Six Sigma discipline with relentless technical synthesis, I transform chaotic legacy systems into high-redundancy, waste-free, scalable environments.
+My value is built on 20+ years of <b>Systems Pattern Recognition</b>. By merging Lean Six Sigma discipline with relentless technical synthesis, I transform chaotic legacy systems into high-redundancy, waste-free, scalable environments.
 <br><br>
 <b>⚙️ The Execution (Scale & Resilience)</b>
 <ul>
