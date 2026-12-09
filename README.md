@@ -4,7 +4,7 @@
 
 ### Systems Solution Architect | ERP Strategy & Automation Lead
 
-Lean Six Sigma Black Belt | 25 Years of Pattern Recognition & System Synthesis
+Lean Six Sigma Black Belt | 20+ Years of Pattern Recognition & System Synthesis
 
 <p><em>Based in the US 🇺🇸</em></p>
 
@@ -75,7 +75,7 @@ My value is built on a quarter-century of <b>Systems Pattern Recognition</b>. By
 <br><br>
 <b>⚙️ The Execution (Scale & Resilience)</b>
 <ul>
-  <li><b>Pattern Recognition:</b> I rely on 25 years of hands-on data points—from bare-metal hardware bays to orchestrating highly distributed enterprise cloud clusters—to spot root causes that traditional methods miss.</li>
+  <li><b>Pattern Recognition:</b> I rely on 20+ years of hands-on data points—from bare-metal hardware bays to orchestrating highly distributed enterprise cloud clusters—to spot root causes that traditional methods miss.</li>
   <li><b>Structural Resilience:</b> I don't build fragile prototypes. While others rush to push messy code, I architect the "Master Version." The result is highly redundant, enterprise-grade data flow.</li>
   <li><b>Mission Critical:</b> Directing 100% of this expertise toward rebuilding Healthcare Architecture via <b>humanOS</b>—a unified, zero-knowledge, local-first data layer designed to dismantle dangerous EHR silos.</li>
 </ul>
@@ -166,7 +166,7 @@ My value is built on a quarter-century of <b>Systems Pattern Recognition</b>. By
   <tr>
     <td align="left">
       <p>⊶ <strong>The Intersection:</strong> Operating exactly at the convergence of veteran systems logic and high-velocity AI.</p>
-      <p>⊶ <strong>Architectural Troubleshooting:</strong> Leveraging 25 years of high-fidelity pattern recognition to isolate architectural bottlenecks instantly.</p>
+      <p>⊶ <strong>Architectural Troubleshooting:</strong> Using 20+ years of high-fidelity pattern recognition to isolate architectural bottlenecks instantly.</p>
       <p>⊶ <strong>Deep Synthesis:</strong> Using AI as a force multiplier to generate clean, high-speed output while retaining absolute architectural and structural control.</p>
       <p>⊶ <strong>Lean Six Sigma Refinement:</strong> Ensuring every deployed solution is mathematically waste-free, highly redundant, and engineered for long-term enterprise survival.</p>
     </td>
