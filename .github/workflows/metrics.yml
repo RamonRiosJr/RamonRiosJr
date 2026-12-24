@@ -13,14 +13,17 @@ jobs:
         steps:
             - uses: lowlighter/metrics@latest
               with:
-                  # Your GitHub token
-                  token: ${{ secrets.GITHUB_TOKEN }}
+                  # Use METRICS_TOKEN PAT (full repo & language stats) when configured; fallback to GITHUB_TOKEN
+                  token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+                  committer_token: ${{ secrets.GITHUB_TOKEN }}
 
                   # Options
                   user: RamonRiosJr
                   template: classic
                   base: header, activity, community, repositories, metadata
-                  config_timezone: America/New_York
+                  base_repositories_batch: 100
+                  config_display: large
+                  config_timezone: America/Denver
 
                   # Isometric Calendar
                   plugin_isocalendar: yes
@@ -28,17 +31,21 @@ jobs:
 
                   # Languages
                   plugin_languages: yes
-                  plugin_languages_analysis_timeout: 15
+                  plugin_languages_analysis_timeout: 30
                   plugin_languages_categories: markup, programming
                   plugin_languages_colors: github
                   plugin_languages_limit: 8
                   plugin_languages_sections: most-used
                   plugin_languages_threshold: 0%
-                  plugin_languages_details: lines, bytes-size, percentage
+                  plugin_languages_details: bytes-size, percentage
+                  plugin_languages_ignored: ""
+                  plugin_languages_skipped: ""
 
-                  # Stars
+                  # Stars & Follow-up
                   plugin_stars: yes
                   plugin_stars_limit: 4
+                  plugin_followup: yes
+                  plugin_followup_sections: repositories
 
                   # Output
                   filename: github-metrics.svg
