@@ -1,202 +1,120 @@
-<div align="center">
+﻿<div align="center">
 
-# Hi, I'm Ramon Rios Jr. 🇵🇷 🐸
+# Ramon Rios Jr. 🇵🇷 🐸
 
-### Systems Solution Architect | ERP Strategy & Automation Lead
+### Senior Systems &amp; Solutions Architect · AI Engineering Orchestrator
 
-Lean Six Sigma Black Belt | 20+ Years of Pattern Recognition & System Synthesis
+**20+ Years Bridging Hardware, Enterprise Cloud, ERP, Automation &amp; AI** · Lean Six Sigma Black Belt (LBBIT #8046295) · Denver, CO / Remote
 
-<p><em>Based in the US 🇺🇸</em></p>
+<br/>
 
-### 🚀 Core Competencies (ATS Optimization)
-**Distributed Cloud Architecture** • **Bare-Metal & Hybrid Infrastructure (Proxmox, Ubuntu)** • **DevOps & CI/CD** • **Enterprise ERP Scaling** • **Lean Six Sigma (Black Belt)** • **Full-Stack Orchestration (Python, C++)** • **Zero-Knowledge Security**
+[![Recruiter Hub](https://img.shields.io/badge/Recruiter_Hub-/hire--me-059669?style=for-the-badge&logo=target&logoColor=white)](https://ramonrios.net/hire-me)
+[![Interactive Resume](https://img.shields.io/badge/Interactive_Resume-/resume/1-0284c7?style=for-the-badge&logo=readthedocs&logoColor=white)](https://ramonrios.net/resume/1)
+[![Engineering Ecosystem](https://img.shields.io/badge/Engineering_Ecosystem-/ecosystem-0891b2?style=for-the-badge&logo=diagramsdotnet&logoColor=white)](https://ramonrios.net/ecosystem)
+[![Commercial Catalog](https://img.shields.io/badge/Coqui_Cloud_Shop-54_Products-10b981?style=for-the-badge&logo=odoo&logoColor=white)](https://coqui.cloud/shop)
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/SYSTEMS_ARCHITECTURE-HARDWARE_BAREBONE_TO_AGENTIC_AI-ffaa00?style=for-the-badge" alt="Architect Veteran Badge" />
-<br><br>
-
-<a href="https://ramonrios.net" target="_blank"><img src="https://img.shields.io/badge/RamonRios.NET-00d2ff?style=for-the-badge&logo=web" /></a>
-<a href="https://humanos.foundation" target="_blank"><img src="https://img.shields.io/badge/humanOS.Foundation-ff00cc?style=for-the-badge&logo=web" /></a>
-<a href="https://coqui.cloud" target="_blank"><img src="https://img.shields.io/badge/coqui.cloud-008A3D?style=for-the-badge&logo=googlecloud" /></a>
-<a href="https://aurahos.io" target="_blank"><img src="https://img.shields.io/badge/AurahOS.io-ffaa00?style=for-the-badge&logo=web" /></a>
-
-<br><br>
-
-### 🔵 Live Enterprise Telemetry & Deployments
-
-<a href="https://github.com/RamonRiosJr" target="_blank">
-  <img src="https://streak-stats.demolab.com?user=RamonRiosJr&theme=blueberry&border_radius=64.5&date_format=M%20j,%20Y&card_width=695&background=transparent&hide_border=true&fire=FF5722&ring=FF9800" alt="GitHub Streak" />
-</a>
-<br>
-<a href="https://github.com/RamonRiosJr/humanos.foundation" target="_blank">
-  <img src="https://img.shields.io/badge/MISSION:_humanOS-SYSTEM_ACTIVE-00d2ff?style=for-the-badge" alt="Mission humanOS" />
-</a>
+[![Architecture Blog](https://img.shields.io/badge/Architecture_Blog-Field_Notes-334155?style=for-the-badge&logo=markdown&logoColor=white)](https://ramonrios.net/blog)
+[![Live Showcase](https://img.shields.io/badge/Live_Showcase-40+_Deployments-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://ramonrios.net/showcase)
+[![Digital vCard](https://img.shields.io/badge/Connect-vCard-6366f1?style=for-the-badge&logo=contactlesspayment&logoColor=white)](https://ramonrios.net/@tito)
+[![Email Ramon](https://img.shields.io/badge/Email-info@ramonrios.net-dc2626?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@ramonrios.net)
 
 </div>
 
-<br>
+---
 
+## Connected Engineering Ecosystem
 
+| Pillar | What It Proves | Explore |
+| :--- | :--- | :--- |
+| **Hiring &amp; Recruiter Hub** | Clear target roles, role-filtered resume, and flagship architecture case studies | [ramonrios.net/hire-me](https://ramonrios.net/hire-me) |
+| **Commercial Software** | Productized, multi-version Odoo 17–20 ERP modules packaged, documented &amp; priced | [coqui.cloud/shop](https://coqui.cloud/shop) |
+| **Free Live Utilities** | Security scanners, TCO calculators, legal generators &amp; desktop productivity tools | [ramonrios.net/ecosystem](https://ramonrios.net/ecosystem) |
+| **Architecture Research** | Production engineering field notes explaining *why* decisions were made | [ramonrios.net/blog](https://ramonrios.net/blog) |
+| **Open Source Footprint** | Live repositories, tooling, and automated multi-repo governance | [github.com/RamonRiosJr](https://github.com/RamonRiosJr) |
 
-<p align="center">
-I am a Solutions Architect and the founder of <b>Coqui Cloud</b>. My value is built on 20+ years of <b>Systems Pattern Recognition</b>. By merging <b>Lean Six Sigma discipline</b> with <b>obsessive technical research</b>, I transform complex chaos into high-redundancy, waste-free environments.<br><br>
-<i>"My continuous contribution graph is the telemetry of an automated, AI-orchestrated CI/CD pipeline I built to manage 5 concurrent enterprise repositories. I actively code, branch, and orchestrate daily—having fully automated my own job hunt—so I can focus entirely on scaling architectural output and deploying zero-knowledge infrastructure."</i>
-</p>
+---
 
-<p align="center"><b>Watch Video 👇</b></p>
-<a href="https://www.youtube.com/watch?v=FJ9et_AQqa4" target="_blank">
-  <img src="https://img.youtube.com/vi/FJ9et_AQqa4/maxresdefault.jpg" alt="AI Orchestration Showcase" width="695" />
-</a>
+## Flagship Production Builds (Provenance-Tagged)
 
-<br><br>
+| System | Scope &amp; Stack | Outcome &amp; Provenance | Evidence |
+| :--- | :--- | :--- | :--- |
+| **Toxicology Ops™ (CDTA Clinical &amp; DOT ERP)** | AWS Fargate, EFS/POSIX, Textract OCR, EDI / Cordant API, Odoo, Terraform | `Measured` **85% reduction** in manual data entry · **$234/mo** AWS ceiling | [Blog: Zero-Downtime](https://ramonrios.net/blog/systems-cloud-architecture-1/zero-downtime-ci-cd-rollouts-in-live-clinical-ops-142) · [OCR](https://ramonrios.net/blog/security-devops-forensics-2/the-ocr-nightmare-engineering-textract-for-the-real-world-137) |
+| **Enterprise Clinical Cloud Modernization** | Microsoft Azure AVD, SharePoint, Active Directory, Hybrid DR | `Verified` **50+ hr cutover** with zero unscheduled downtime across **6 clinics &amp; 2 hospitals** | [Case Study](https://ramonrios.net/hire-me) |
+| **Multi-Agent AI Automation Pipeline** | n8n, MCP, webhooks, deterministic prompt guardrails, human-in-the-loop QA | `Measured` **6× output** (5 → 30 posts/mo) at **$0–&lt;$1/mo** compute | [Live Blog](https://ramonrios.net/blog) |
+| **Sovereign Bare-Metal Cluster &amp; Module Factory** | Proxmox VE, Caddy multi-tenant edge, Docker, PostgreSQL, automated CI/audit | `Measured` **99.98%** 30d NOC SLA · **50+ Odoo 17–20 modules** governed by automated drift checks | [Ecosystem](https://ramonrios.net/ecosystem) · [Shop](https://coqui.cloud/shop) |
 
-<a href="https://ramonrios.net/@tito" target="_blank"><img src="https://img.shields.io/badge/Let's_Connect-vCard-8A2BE2?style=for-the-badge&logo=linktree&logoColor=white" /></a>
-<a href="https://coqui.cloud" target="_blank"><img src="https://img.shields.io/badge/Coqui_Cloud-Business-blue?style=for-the-badge&logo=google-cloud" /></a>
-<a href="https://ramonrios.net" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Website-success?style=for-the-badge&logo=firefox" /></a>
-<a href="mailto:YOUR_EMAIL_HERE"><img src="https://img.shields.io/badge/Contact-Email_Me-red?style=for-the-badge&logo=gmail" /></a>
+---
 
-</div>
-
-<hr />
+## How I Engineer (Systems Architecture &amp; AI Orchestration)
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="62%" valign="top">
 
-<div>
-    <div align="center">
-<b>📜 The Philosophy: Logic Over Syntax</b>
-</div>
-<br>
-<em>"I don't simply read code; I feel the logic like a physical pattern. I take an architecture like a basketball—I grab it, bounce it back and forth, feel the weight of it. I trace the seams, the tiny texture shapes, feeling for the weak points. That's how I see technology. I don't just build systems; I engineer them for unbreakable integrity."</em>
-<br><br>
-My value is built on 20+ years of <b>Systems Pattern Recognition</b>. By merging Lean Six Sigma discipline with relentless technical synthesis, I transform chaotic legacy systems into high-redundancy, waste-free, scalable environments.
-<br><br>
-<b>⚙️ The Execution (Scale & Resilience)</b>
+<p>I have <strong>20+ years of hands-on experience</strong> spanning bare-metal hardware, networking, Linux/Windows infrastructure, enterprise ERP, business processes, automation, and AI integration.</p>
+
 <ul>
-  <li><b>Pattern Recognition:</b> I rely on 20+ years of hands-on data points—from bare-metal hardware bays to orchestrating highly distributed enterprise cloud clusters—to spot root causes that traditional methods miss.</li>
-  <li><b>Structural Resilience:</b> I don't build fragile prototypes. While others rush to push messy code, I architect the "Master Version." The result is highly redundant, enterprise-grade data flow.</li>
-  <li><b>Mission Critical:</b> Directing 100% of this expertise toward rebuilding Healthcare Architecture via <b>humanOS</b>—a unified, zero-knowledge, local-first data layer designed to dismantle dangerous EHR silos.</li>
+  <li><strong>Outcome-First Architecture:</strong> Understand the operational bottleneck, map failure modes, and design clean, maintainable systems before writing code.</li>
+  <li><strong>AI-Assisted Orchestration:</strong> Use AI agents and modern tooling to accelerate implementation while retaining full ownership of architecture, security review, testing, and production reliability.</li>
+  <li><strong>Externalized Engineering Memory:</strong> Every decision, trade-off, rollout, and post-mortem is captured as a searchable Architecture Decision Record, runbook, or technical briefing — nothing lives solely in one person's head.</li>
+  <li><strong>Lean Six Sigma Discipline:</strong> Remove waste, automate repetitive toil, measure outcomes honestly (distinguishing <em>Measured</em>, <em>Verified</em>, and <em>Modeled</em> numbers), and engineer for long-term ownership.</li>
 </ul>
 
-📫 <b>Connect with the movement:</b> <a href="https://humanos.foundation">humanos.foundation</a> | 💼 <b>Enterprise IT:</b> <a href="https://coqui.cloud">Coqui Cloud</a>
-<br>
-<div align="center">
-    <a href="https://RamonRios.NET/r/40th-Birthday-Github"><img src="https://img.shields.io/badge/📖_The_Invisible_Adversary-Read_The_Origin_Story-8A2BE2?style=for-the-badge" alt="Read the Full Story" /></a>
+<p>
+  <a href="https://humanos.foundation"><img src="https://img.shields.io/badge/Venture-humanOS.Foundation-db2777?style=flat-square" alt="humanOS.Foundation" /></a>
+  <a href="https://aurahos.io"><img src="https://img.shields.io/badge/Venture-Aura_hOS-d97706?style=flat-square" alt="Aura hOS" /></a>
+  <a href="https://coqui.cloud"><img src="https://img.shields.io/badge/Company-Coqui_Cloud_Dev_Co.-059669?style=flat-square" alt="Coqui Cloud Dev Co." /></a>
+  <a href="https://ramonriosjr.github.io/tech-cloud/"><img src="https://img.shields.io/badge/Interactive-3D_Tech_Cloud-6366f1?style=flat-square" alt="3D Tech Cloud" /></a>
+</p>
 
 </td>
-<td width="40%" valign="middle" align="center">
-    <a href="https://ramonrios.net" target="_blank">
-        <img src="https://ramonrios.net/web/image/1583-fd368aba" width="100%" alt="Ramon Rios" />
-    </a>
+<td width="38%" valign="middle" align="center">
+  <a href="https://ramonrios.net/hire-me">
+    <img src="https://ramonrios.net/web/image/1583-fd368aba" width="260" alt="Ramon Rios Jr." />
+  </a>
 </td>
 </tr>
 </table>
 
-<br />
+---
 
-### 🛠️ The Arsenal (Tech Stack)
+## Core Architecture Stack
 
-<table width="100%">
-  <tr>
-    <th width="25%" align="center"><b>☁️ Infrastructure & Cloud</b></th>
-    <th width="25%" align="center"><b>⚡ DevOps & Automation</b></th>
-    <th width="25%" align="center"><b>🛡️ Network Security & Enterprise</b></th>
-    <th width="25%" align="center"><b>💻 Full Stack Orchestration</b></th>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
-      <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox" />
-      <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-      <br>
-      <img src="https://img.shields.io/badge/Caddy-00ADD8?style=flat-square&logo=caddy&logoColor=white" alt="Caddy" />
-      <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
-      <br>
-      <img src="https://img.shields.io/badge/Synology_NAS-B3B3B3?style=flat-square&logo=synology&logoColor=white" alt="Synology" />
-      <img src="https://img.shields.io/badge/Ubiquiti_UniFi-0559C9?style=flat-square&logo=ubiquiti&logoColor=white" alt="Ubiquiti" />
-    </td>
-    <td align="center" valign="top">
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      <br>
-      <img src="https://img.shields.io/badge/n8n_Workflow-FF6584?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-      <img src="https://img.shields.io/badge/MobaXterm-002F5F?style=flat-square&logo=linux&logoColor=white" alt="MobaXterm" />
-      <br>
-      <img src="https://img.shields.io/badge/Shell_Script-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
-      <img src="https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
-      <br>
-      <img src="https://img.shields.io/badge/SSH-Access-lightgrey?style=flat-square&logo=webrtc" alt="SSH" />
-    </td>
-    <td align="center" valign="top">
-      <img src="https://img.shields.io/badge/Odoo_ERP-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo" />
-      <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali" />
-      <br>
-      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Lean_Six_Sigma-Black_Belt-black?style=flat-square" alt="Lean Six Sigma" />
-    </td>
-    <td align="center" valign="top">
-      <img src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <br>
-      <img src="https://img.shields.io/badge/Jupyter-%23F37626.svg?style=flat-square&logo=Jupyter&logoColor=white" alt="Jupyter" />
-      <img src="https://img.shields.io/badge/reStructuredText-5e81ac?style=flat-square" alt="reStructuredText" />
-      <br>
-      <img src="https://img.shields.io/badge/XML--RPC-Integration-orange?style=flat-square" alt="XML-RPC" />
-      <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
-      <br>
-      <img src="https://img.shields.io/badge/MQTT-3C5280?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
-      <img src="https://img.shields.io/badge/zstd_Compression-gray?style=flat-square" alt="Zstandard" />
-    </td>
-  </tr>
-</table>
+| ☁️ Cloud &amp; Infrastructure | ⚡ Automation &amp; AI Orchestration | 🛡️ Enterprise ERP &amp; Security | 💻 Languages, Data &amp; Integration |
+| :---: | :---: | :---: | :---: |
+| ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | ![Odoo](https://img.shields.io/badge/Odoo_17--20-714B67?style=flat-square&logo=odoo&logoColor=white) ![Zero-Trust](https://img.shields.io/badge/Zero--Trust-0f172a?style=flat-square&logo=cloudflare&logoColor=f38020) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| ![Proxmox](https://img.shields.io/badge/Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) | ![Git](https://img.shields.io/badge/Git_CI/CD-F05032?style=flat-square&logo=git&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) | ![REST](https://img.shields.io/badge/REST_%2F_Webhooks-0284c7?style=flat-square&logo=fastapi&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) |
+| ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white) ![UniFi](https://img.shields.io/badge/UniFi-0559C9?style=flat-square&logo=ubiquiti&logoColor=white) | ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![MCP](https://img.shields.io/badge/AI_Agents_&_MCP-059669?style=flat-square&logo=openai&logoColor=white) | ![HIPAA](https://img.shields.io/badge/HIPAA_&_PCI_Patterns-334155?style=flat-square&logo=letsencrypt&logoColor=white) ![LSSBB](https://img.shields.io/badge/Lean_Six_Sigma-Black_Belt-000000?style=flat-square) | ![Arduino](https://img.shields.io/badge/Arduino_%2F_MQTT-00979D?style=flat-square&logo=arduino&logoColor=white) ![Linux](https://img.shields.io/badge/Linux_Ops-FCC624?style=flat-square&logo=linux&logoColor=black) |
 
-<br />
-<div align="center">
-  <a href="https://ramonriosjr.github.io/tech-cloud/" target="_blank">
-    <img src="https://img.shields.io/badge/🚀_View_Interactive_3D_Tech_Cloud-Click_Here-8A2BE2?style=for-the-badge" />
-  </a>
-</div>
+---
 
-<hr />
-
-<h3>🤖 The Workflow (Human-AI Synergy)</h3>
-
-<table width="100%">
-  <tr>
-    <td align="left">
-      <p>⊶ <strong>The Intersection:</strong> Operating exactly at the convergence of veteran systems logic and high-velocity AI.</p>
-      <p>⊶ <strong>Architectural Troubleshooting:</strong> Using 20+ years of high-fidelity pattern recognition to isolate architectural bottlenecks instantly.</p>
-      <p>⊶ <strong>Deep Synthesis:</strong> Using AI as a force multiplier to generate clean, high-speed output while retaining absolute architectural and structural control.</p>
-      <p>⊶ <strong>Lean Six Sigma Refinement:</strong> Ensuring every deployed solution is mathematically waste-free, highly redundant, and engineered for long-term enterprise survival.</p>
-    </td>
-  </tr>
-</table>
-
-<hr />
-
-<h3>📊 My GitHub Stats</h3>
+## AI Orchestration Showcase
 
 <div align="center">
-<table width="100%">
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RamonRiosJr&theme=tokyonight" />
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img src="github-metrics.svg" alt="GitHub Metrics" />
-      </a>
-    </td>
-  </tr>
-</table>
-</div>
+
+<a href="https://www.youtube.com/watch?v=FJ9et_AQqa4">
+  <img src="https://img.youtube.com/vi/FJ9et_AQqa4/maxresdefault.jpg" alt="AI Orchestration Showcase" width="680" />
+</a>
+
+<br/>
+<a href="https://RamonRios.NET/r/40th-Birthday-Github"><img src="https://img.shields.io/badge/Read_The_Origin_Story-The_Invisible_Adversary-6366f1?style=for-the-badge" alt="Read the Origin Story" /></a>
+
 </div>
 
-<br />
+---
 
-
+## GitHub Activity &amp; Metrics
 
 <div align="center">
-<p><img src="https://komarev.com/ghpvc/?username=RamonRiosJr&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-</p>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RamonRiosJr&theme=tokyonight" alt="Ramon Rios Jr. GitHub Profile Summary" width="760" />
+
+<br/><br/>
+
+<img src="./github-metrics.svg" alt="Ramon Rios Jr. Detailed GitHub Metrics" width="620" />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=RamonRiosJr&label=Profile%20Views&color=059669&style=for-the-badge" alt="Profile Views" />
+
+</div>
