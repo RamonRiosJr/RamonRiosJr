@@ -4,17 +4,17 @@
 
 ### Senior Systems &amp; Solutions Architect · AI Engineering Orchestrator
 
-**20+ Years Bridging Hardware, Enterprise Cloud (GCP Homebase), ERP, Automation &amp; AI** · <a href="https://verify.msicertified.org/verify/8046295" target="_blank" rel="noopener noreferrer"><strong>Lean Six Sigma Black Belt (LBBIT #8046295) ↗</strong></a> · Denver, CO / Remote
+**20+ Years Bridging Hardware, Enterprise Cloud (AWS / Azure / GCP / Proxmox), ERP, Automation &amp; AI** · <a href="https://verify.msicertified.org/verify/8046295" target="_blank" rel="noopener noreferrer"><strong>Lean Six Sigma Black Belt (LBBIT #8046295) ↗</strong></a> · Denver, CO / Remote
 
 <br/>
 
 [![Recruiter Hub](https://img.shields.io/badge/Recruiter_Hub-/hire--me-059669?style=for-the-badge&logo=target&logoColor=white)](https://ramonrios.net/hire-me)
 [![Interactive Resume](https://img.shields.io/badge/Interactive_Resume-/resume/1-0284c7?style=for-the-badge&logo=readthedocs&logoColor=white)](https://ramonrios.net/resume/1)
 [![Engineering Ecosystem](https://img.shields.io/badge/Engineering_Ecosystem-/ecosystem-0891b2?style=for-the-badge&logo=diagramsdotnet&logoColor=white)](https://ramonrios.net/ecosystem)
-[![Commercial Catalog](https://img.shields.io/badge/Coqui_Cloud_Shop-54_Products-10b981?style=for-the-badge&logo=odoo&logoColor=white)](https://coqui.cloud/shop)
+[![Commercial Catalog](https://img.shields.io/badge/Coqui_Cloud_Shop-60_Products-10b981?style=for-the-badge&logo=odoo&logoColor=white)](https://coqui.cloud/shop)
 
 [![Architecture Blog](https://img.shields.io/badge/Architecture_Blog-Field_Notes-334155?style=for-the-badge&logo=markdown&logoColor=white)](https://ramonrios.net/blog)
-[![Live Showcase](https://img.shields.io/badge/Live_Showcase-40+_Deployments-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://ramonrios.net/showcase)
+[![Live Showcase](https://img.shields.io/badge/Live_Showcase-56+_Deployments-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://ramonrios.net/showcase)
 [![Digital vCard](https://img.shields.io/badge/Connect-vCard-6366f1?style=for-the-badge&logo=contactlesspayment&logoColor=white)](https://ramonrios.net/@tito)
 [![Email Ramon](https://img.shields.io/badge/Email-info@ramonrios.net-dc2626?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@ramonrios.net)
 
